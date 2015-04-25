@@ -1,5 +1,7 @@
 ## Getting started:
 
+***
+
 ## 1.WOOD PRODUCTION:
 you will need to get your wood production up cause tools wear of quickly initially. Initially just kill mobs around spawn for items like stones, torches, apples. Killing rats gives wood.
 When you reach level 2 xp you can make stone sword for more effective monster hunt. 
